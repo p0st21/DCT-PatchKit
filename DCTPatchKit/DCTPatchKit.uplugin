@@ -1,5 +1,5 @@
 {
-  "FileVersion": 3, "Version": 1, "VersionName": "0.1.0",
+  "FileVersion": 3, "Version": 2, "VersionName": "0.1.1",
   "FriendlyName": "DCT Patch Kit",
   "Description": "Editor only. Opens the game's own functions, variables, structs and classes to mod Blueprints.",
   "Category": "Mods", "CreatedBy": "p0st21", "CanContainContent": false, "EnabledByDefault": false,

@@ -11,7 +11,7 @@ flags in the running editor. It changes no file of the kit or the game.
 You need the official DCT ModKit 1.0.3 and Unreal Engine 5.8. This is for people who make mods: players don't need it.
 
 1. Close the Unreal editor.
-2. Download `DCTPatchKit-v0.1.0.zip` from [Releases](https://github.com/p0st21/DCT-PatchKit/releases).
+2. Download `DCTPatchKit-v0.1.1.zip` from [Releases](https://github.com/p0st21/DCT-PatchKit/releases).
 3. Extract it into the kit's `Plugins` folder, so that `Plugins/DCTPatchKit/DCTPatchKit.uplugin` exists.
 4. Open `AITycoon.uproject`, go to **Edit > Plugins**, tick **DCT Patch Kit** and restart the editor.
 5. Check: the Output Log has a line that starts with `LogDCTPatchKit: Display: Opened to Blueprints`.
