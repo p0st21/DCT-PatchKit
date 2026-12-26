@@ -27,7 +27,7 @@ To remove it, untick the plugin and delete `Plugins/DCTPatchKit`.
 | Replace | network calls (`Server...`, `Client...`, `Multicast...`) in a Blueprint child of a game class |
 
 In a graph, right-click and search for the name. Functions are under **DCT Patch**.
-What each function does: https://dct.alastairw.uk/llms.txt
+Full list of the opened functions: [FUNCTIONS.md](FUNCTIONS.md). What each one does: https://dct.alastairw.uk/llms.txt
 
 ## Replacing a game object
 

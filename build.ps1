@@ -22,7 +22,7 @@ $text = [regex]::Replace($text, '(?i)([A-Z]:[\\/]Users[\\/])([^\\/\x00]+)', { pa
 $stage = Join-Path $WorkDir 'stage\DCTPatchKit'
 if (Test-Path $stage) { Remove-Item $stage -Recurse -Force }
 New-Item -ItemType Directory -Force "$stage\Binaries\Win64" | Out-Null
-Copy-Item "$plugin\DCTPatchKit.uplugin", "$plugin\Source", "$PSScriptRoot\README.md", "$PSScriptRoot\LICENSE" $stage -Recurse
+Copy-Item "$plugin\DCTPatchKit.uplugin", "$plugin\Source", "$PSScriptRoot\README.md", "$PSScriptRoot\FUNCTIONS.md", "$PSScriptRoot\LICENSE" $stage -Recurse
 Copy-Item $dll, (Join-Path $package 'Binaries\Win64\UnrealEditor.modules') "$stage\Binaries\Win64"
 
 $dist = Join-Path $PSScriptRoot 'dist'
