@@ -1,0 +1,15 @@
+# Local working notes
+CLAUDE.md
+/.claude/
+/.mcp.json
+
+# Build output: the built plugin is attached to each release instead
+Binaries/
+Intermediate/
+Saved/
+/build/
+/dist/
+*.pdb
+
+# Written by the Unreal build tool
+/DCTPatchKit/Config/
