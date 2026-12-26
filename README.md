@@ -1,3 +1,5 @@
+![DCT Patch Kit: use the game functions the ModKit keeps locked, straight from Blueprints](https://raw.githubusercontent.com/p0st21/DCT-PatchKit/main/docs/banner.png)
+
 # DCT Patch Kit
 
 An editor plugin for the DCT ModKit 1.0.3. It lets mod Blueprints use game functions and variables that the kit normally
