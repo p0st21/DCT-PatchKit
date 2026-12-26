@@ -1,7 +1,7 @@
 # Functions the DCT Patch Kit opens
 
 Every function the plugin opens to mod Blueprints: 324 functions in 101 classes. The list was written by the plugin
-itself while it ran in the DCT ModKit 1.0.3, so it holds for that version. Variables (about 6,750) are not listed here.
+itself while it ran in the DCT ModKit 1.0.3, so it holds for that version. For variables, see [VARIABLES.md](VARIABLES.md).
 
 ## How to read it
 
